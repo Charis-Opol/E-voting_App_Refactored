@@ -1,0 +1,43 @@
+{
+  "candidates": {},
+  "candidate_id_counter": 1,
+  "voting_stations": {},
+  "station_id_counter": 1,
+  "polls": {},
+  "poll_id_counter": 1,
+  "positions": {},
+  "position_id_counter": 1,
+  "voters": {},
+  "voter_id_counter": 1,
+  "admins": {
+    "1": {
+      "username": "admin1",
+      "password": "ac9689e2272427085e35b9d3e3e8bed88cb3434828b43b86fc0596cad4c6e270",
+      "full_name": "Charis Opol",
+      "email": "charisopol@gmail.com",
+      "role": "election_officer",
+      "is_active": true,
+      "created_at": "2026-03-17 10:24:59.474897",
+      "id": 1
+    }
+  },
+  "admin_id_counter": 2,
+  "votes": [],
+  "audit_log": [
+    {
+      "action_name": "ADMIN_LOGIN",
+      "performed_by": "admin",
+      "details": "Admin login successful",
+      "recorded_at": "2026-03-17 10:18:04.205304",
+      "id": 1
+    },
+    {
+      "action_name": "CREATE_ADMIN",
+      "performed_by": "admin",
+      "details": "Created admin: admin1 (Role: election_officer)",
+      "recorded_at": "2026-03-17 10:24:59.477654",
+      "id": 2
+    }
+  ],
+  "admins_id_counter": 2
+}
